@@ -1,0 +1,10 @@
+.one{
+    background: linear-gradient(to bottom, green, yellow, aqua, orange, brown);
+    height: 200px;
+}
+.two {
+    background: radial-gradient(circle, red ,pink,yellow,aqua );
+    height: 200px;
+
+}
+
